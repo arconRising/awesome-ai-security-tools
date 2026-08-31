@@ -641,6 +641,28 @@
                 "updated": "2026-07-27",
                 "snapshot": "2026-08-01"
               }
+            },
+            {
+              "name": "correctover-scan",
+              "repo": "Correctover/correctover-scan",
+              "desc": "Zero-config npm CLI that scans MCP client configuration files (Claude Desktop, Cursor, VS Code, generic mcp.json) for security misconfigurations — credential exposure, SSRF, missing authentication/transport encryption, timeouts and audit logging — with findings mapped to OWASP AISVS controls and JSON/SARIF output for CI.",
+              "status": [
+                "open_source"
+              ],
+              "license": "MIT",
+              "flags": [
+                "early_stage"
+              ],
+              "related": [
+                {
+                  "label": "mcp-guardian",
+                  "url": "https://github.com/alexandriashai/mcp-guardian"
+                },
+                {
+                  "label": "aguara",
+                  "url": "https://github.com/garagon/aguara"
+                }
+              ]
             }
           ]
         },
